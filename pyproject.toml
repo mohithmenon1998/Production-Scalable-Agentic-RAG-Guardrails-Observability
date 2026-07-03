@@ -38,5 +38,6 @@ dependencies = [
     "requests",
     "sentence-transformers",
     "streamlit",
+    "unstructured==0.23.1",
     "uvicorn[standard]",
 ]
